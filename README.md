@@ -1,61 +1,60 @@
+<div align="center">
+
 # Nadeem Ahmad
 
-**Lead Software Engineer · Technical Lead · Omnichannel Commerce · Distributed Systems**
+**Lead Software Engineer · Technical Lead**
 
-IBM Sterling OMS | Java & Spring Boot Microservices | Apache Kafka | Technical Solution Design
+IBM Sterling OMS · Java & Spring Boot · Apache Kafka · Omnichannel Commerce · Distributed Systems
 
-[LinkedIn](https://www.linkedin.com/in/nadeem-ahmad/) · Greater Delhi Area, India
+[LinkedIn](https://www.linkedin.com/in/nadeem-ahmad/) · [Engineering Portfolio](https://github.com/nahmad007/Ecommerce) · Greater Delhi Area, India
+
+</div>
 
 ---
 
-## About me
+## Engineering focus
 
-I'm a hands-on Lead Software Engineer with nearly 11 years of experience building enterprise e-commerce and omnichannel retail systems. My work connects digital storefronts, order management, inventory, stores and fulfillment networks through reliable, scalable integrations.
+I build enterprise commerce systems that connect digital storefronts, order management, inventory, stores and fulfillment networks. With nearly 11 years of hands-on experience, I combine order management domain expertise, Java engineering, distributed integration and technical solution design.
 
-I combine deep order management domain knowledge with Java engineering, event-driven microservices and technical solution design. I enjoy translating agreed business requirements into practical service designs, integration contracts, working prototypes and production-ready implementations.
+My focus is designing and delivering reliable services from agreed business requirements: defining boundaries and contracts, prototyping technical options, implementing services, reviewing code, validating behavior and supporting releases.
 
-## Selected professional experience
+## Professional experience
 
-- **Perfaware:** Led up to eight engineers across service design, code reviews, testing and releases. For lululemon, collaborated with architects to design and prototype Spring Boot services for asynchronous order intake through Apache Kafka, and built inventory services supporting customer care and store pickup.
-- **CEBS Worldwide:** Helped integrate two retail storefronts and five marketplaces with IBM Sterling OMS for Metro Shoes and Mochi Shoes. Configured sourcing rules and implemented checkout inventory reservation and cancellation flows.
+<table>
+<tr><td><strong>Perfaware</strong><br>Lead Software Engineer</td><td>Led up to eight engineers across service design, code reviews, testing and releases. Collaborated with architects on asynchronous order intake and built inventory services supporting customer care and store pickup for lululemon.</td></tr>
+<tr><td><strong>CEBS Worldwide</strong><br>Senior Software Engineer</td><td>Helped connect two retail storefronts and five marketplaces to IBM Sterling OMS for Metro Shoes and Mochi Shoes. Configured sourcing rules and implemented checkout inventory reservation and cancellation flows.</td></tr>
+</table>
+
+## Architecture & engineering portfolio
+
+[**Commerce Engineering & System Design**](https://github.com/nahmad007/Ecommerce) is a public study portfolio exploring the trade-offs and failure modes of distributed commerce systems. It contains AI-assisted, vendor-neutral reference designs for learning and discussion, not confidential client implementations.
+
+| Reference design | What it explores |
+| --- | --- |
+| [01 · Enterprise commerce architecture](https://github.com/nahmad007/Ecommerce/blob/master/architecture/01-commerce-system.md) | Domain boundaries, data ownership, checkout, OMS and fulfillment |
+| [02 · Event-driven order orchestration](https://github.com/nahmad007/Ecommerce/blob/master/architecture/02-order-orchestration.md) | Durable intake, outbox, event contracts, ordering and idempotency |
+| [03 · Inventory & fulfillment](https://github.com/nahmad007/Ecommerce/blob/master/architecture/03-inventory-fulfillment.md) | Stock promises, atomic holds, sourcing and pickup |
+| [04 · Payments & returns](https://github.com/nahmad007/Ecommerce/blob/master/architecture/04-payments-returns.md) | Authorization, partial capture, refunds and reconciliation |
+| [05 · Service reliability](https://github.com/nahmad007/Ecommerce/blob/master/architecture/05-reliability.md) | Observability, retry policies, fault isolation and recovery |
+
+**Executable learning lab:** [Java inventory reservation concurrency](https://github.com/nahmad007/Ecommerce/tree/master/labs/inventory-reservation) — illustrates atomic stock checks and idempotent requests in a single JVM. Local self-tests passed with 25 units and 80 competing requests; the lab is a starter reference, not a distributed production service.
+
+For professional experience case studies, see the [LinkedIn Featured section](https://www.linkedin.com/in/nadeem-ahmad/details/featured/).
 
 ## Technical expertise
 
-| Area | Technologies and capabilities |
+| Discipline | Technologies and capabilities |
 | --- | --- |
-| Omnichannel commerce | IBM Sterling OMS, inventory, sourcing, fulfillment, store pickup, returns and payments |
-| Backend engineering | Java, Spring Boot, REST APIs, enterprise integration and service design |
-| Event-driven systems | Apache Kafka, Avro, JMS/MQ, asynchronous processing and integration contracts |
-| System reliability | Idempotency, retries, dead-letter handling, testing, observability and troubleshooting |
-| Cloud and delivery | Docker, Kubernetes, AWS, CI/CD and Splunk |
-| Engineering leadership | Technical design, hands-on delivery, code reviews, mentoring and cross-team collaboration |
+| Commerce & OMS | IBM Sterling OMS, inventory, sourcing, fulfillment, store pickup, order lifecycle, returns, payments |
+| Backend engineering | Java, Spring Boot, REST APIs, enterprise integration; component and service design |
+| Event-driven architecture | Apache Kafka, Avro, JMS/MQ, asynchronous processing, integration contracts |
+| Reliability & quality | Idempotency, retries, dead-letter handling, integration testing, JMeter, observability |
+| Cloud & deployment | Docker, Kubernetes, AWS, CI/CD, Splunk |
+| Technical leadership | Cross-team collaboration, feasibility prototypes, code reviews, mentoring and delivery |
 
-## Engineering portfolio
+## Current direction
 
-My [LinkedIn Featured section](https://www.linkedin.com/in/nadeem-ahmad/details/featured/) contains five engineering case-study themes from my professional experience:
+Deepening system design, architecture trade-offs and advanced Java engineering through independently developed exercises and progressively more realistic public projects. Interested in hands-on Lead Software Engineer and Technical Lead roles involving technical solution design for distributed commerce.
 
-| Theme | Focus |
-| --- | --- |
-| Enterprise commerce architecture | Connecting storefronts, marketplaces, OMS and fulfillment systems |
-| Event-driven microservices | Asynchronous order intake, service boundaries, Kafka and Avro contracts |
-| Inventory and fulfillment | Availability, reservations, sourcing, pickup and store fulfillment |
-| Payments and returns | Partial captures, split shipments, reconciliation and returns |
-| Service reliability | Searchable telemetry, failure investigation, testing and stale inventory detection |
+[Connect on LinkedIn](https://www.linkedin.com/in/nadeem-ahmad/)
 
-### Public portfolio roadmap
-
-I'm building this GitHub portfolio around original, independently developed demonstrations of these concepts:
-
-- Event-driven order orchestration using Java, Spring Boot and Kafka.
-- Inventory availability and reservation services.
-- Omnichannel fulfillment and sourcing system design.
-- Payment and return workflow simulations.
-- Distributed-system reliability, observability and integration testing.
-
-These are planned personal engineering projects, not published client implementations. Public examples will use synthetic data and will not contain proprietary source code, production configurations or confidential information.
-
-## Connect
-
-I'm interested in Lead Software Engineer and Technical Lead opportunities that combine hands-on engineering with technical solution design for distributed commerce systems.
-
-[View my professional experience and engineering case studies on LinkedIn](https://www.linkedin.com/in/nadeem-ahmad/).

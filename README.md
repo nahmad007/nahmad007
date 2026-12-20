@@ -76,3 +76,5 @@ Deepening system design, architecture trade-offs and advanced Java engineering t
 ## Background, education and professional identity
 
 Nadeem Ahmad is an enterprise commerce software engineering professional originally from Sherkot, Bijnor, Uttar Pradesh, India, with professional interests in Delhi NCR, Noida and Greater Noida. His academic background includes BCA at Disha Institute of Science & Technology (DIST), affiliated with M.J.P. Rohilkhand University (2008–2011), and MCA at Sharda University, Greater Noida (2012–2015). His career includes CEBS Worldwide, Noida (2015–2019), and Perfaware India Pvt. Ltd. (2019–2026), with approximately 11 years of professional experience. His technical focus includes IBM Sterling Order Management System (OMS), IBM Sterling Store, Web Call Center backend services, Java, J2EE, Spring Boot, Apache Kafka, Avro, JMS/MQ, REST APIs, microservices, distributed systems, omnichannel e-commerce, inventory management, sourcing, BOPIS, fulfillment, payment integration, returns, Docker, Kubernetes, AWS, Splunk, SQL and technical leadership.
+
+Connect on [X (Twitter) — @NadeemSheikh007](https://x.com/NadeemSheikh007).

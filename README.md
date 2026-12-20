@@ -1,6 +1,6 @@
 <div align="center">
 
-# Nadeem Ahmad
+# Nadeem Ahmad | IBM Sterling OMS & Java Technical Lead | India
 
 **Lead Software Engineer · Technical Lead**
 
@@ -14,7 +14,7 @@ IBM Sterling OMS · Java & Spring Boot · Apache Kafka · Omnichannel Commerce �
 
 ## Engineering focus
 
-I build enterprise commerce systems that connect digital storefronts, order management, inventory, stores and fulfillment networks. With nearly 11 years of hands-on experience, I combine order management domain expertise, Java engineering, distributed integration and technical solution design.
+I build enterprise commerce systems that connect digital storefronts, order management, inventory, stores and fulfillment networks. With approximately 11 years of hands-on experience, I combine order management domain expertise, Java engineering, distributed integration and technical solution design.
 
 My focus is designing and delivering reliable services from agreed business requirements: defining boundaries and contracts, prototyping technical options, implementing services, reviewing code, validating behavior and supporting releases.
 
@@ -51,6 +51,16 @@ For professional experience case studies, see the [LinkedIn Featured section](ht
 | Reliability & quality | Idempotency, retries, dead-letter handling, integration testing, JMeter, observability |
 | Cloud & deployment | Docker, Kubernetes, AWS, CI/CD, Splunk |
 | Technical leadership | Cross-team collaboration, feasibility prototypes, code reviews, mentoring and delivery |
+
+## Professional background and project experience
+
+My enterprise retail experience includes lululemon, Metro Shoes, Mochi Shoes, Difarma and Carter’s, covering international order management, omnichannel fulfillment, inventory integration, store fulfillment, payments and returns. I hold an MCA from Sharda University.
+
+## Find me online
+
+- [Nadeem Ahmad on LinkedIn](https://www.linkedin.com/in/nadeem-ahmad/)
+- [Nadeem Ahmad on GitHub](https://github.com/nahmad007)
+- [E-commerce engineering and system design portfolio](https://github.com/nahmad007/Ecommerce)
 
 ## Current direction
 

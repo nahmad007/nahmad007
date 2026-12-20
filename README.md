@@ -71,7 +71,7 @@ Deepening system design, architecture trade-offs and advanced Java engineering t
 
 ## Personal website
 
-[Professional portfolio website source](https://github.com/nahmad007/nahmad007.github.io) — public website deployment pending.
+[Nadeem Ahmad — Professional portfolio website](https://nahmad007.github.io/) · [Website source](https://github.com/nahmad007/nahmad007.github.io)
 
 ## Background, education and professional identity
 

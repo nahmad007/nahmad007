@@ -6,7 +6,7 @@
 
 IBM Sterling OMS · Java & Spring Boot · Apache Kafka · Omnichannel Commerce · Distributed Systems
 
-[LinkedIn](https://www.linkedin.com/in/nadeem-ahmad/) · [Engineering Portfolio](https://github.com/nahmad007/Ecommerce) · Greater Delhi Area, India
+[LinkedIn](https://www.linkedin.com/in/nadeem-ahmad/) · [Professional website](https://nahmad007.github.io/) · [Engineering Portfolio](https://github.com/nahmad007/Ecommerce) · Greater Delhi Area, India
 
 </div>
 
@@ -45,7 +45,7 @@ For professional experience case studies, see the [LinkedIn Featured section](ht
 
 | Discipline | Technologies and capabilities |
 | --- | --- |
-| Commerce & OMS | IBM Sterling OMS, inventory, sourcing, fulfillment, store pickup, order lifecycle, returns, payments |
+| Commerce & OMS | IBM Sterling Order Management System (OMS), IBM Sterling Store, Web Call Center backend services, inventory, sourcing, fulfillment, store pickup, order lifecycle, returns, payments |
 | Backend engineering | Java, Spring Boot, REST APIs, enterprise integration; component and service design |
 | Event-driven architecture | Apache Kafka, Avro, JMS/MQ, asynchronous processing, integration contracts |
 | Reliability & quality | Idempotency, retries, dead-letter handling, integration testing, JMeter, observability |
@@ -73,8 +73,10 @@ Deepening system design, architecture trade-offs and advanced Java engineering t
 
 [Nadeem Ahmad — Professional portfolio website](https://nahmad007.github.io/) · [Website source](https://github.com/nahmad007/nahmad007.github.io)
 
-## Background, education and professional identity
+## Background and education
 
-I was born in Delhi, India, and my family has roots in Sherkot, Bijnor, Uttar Pradesh. I’m interested in opportunities across Delhi NCR, including Noida and Greater Noida. I earned a BCA at Disha Institute of Science & Technology (DIST), affiliated with M.J.P. Rohilkhand University (2008–2011), and an MCA at Sharda University, Greater Noida (2012–2015). I worked at CEBS Worldwide, Noida (2015–2019), and Perfaware India Pvt. Ltd. (2019–2026), with approximately 11 years of professional experience. My technical focus includes IBM Sterling Order Management System (OMS), IBM Sterling Store, Web Call Center backend services, Java, J2EE, Spring Boot, Apache Kafka, Avro, JMS/MQ, REST APIs, microservices, distributed systems, omnichannel e-commerce, inventory management, sourcing, BOPIS, fulfillment, payment integration, returns, Docker, Kubernetes, AWS, Splunk, SQL and technical leadership.
+I was born in Delhi, India, and my family has roots in Sherkot, Bijnor, Uttar Pradesh. I’m interested in opportunities across Delhi NCR, including Noida and Greater Noida.
+
+I earned a BCA at Disha Institute of Science & Technology (DIST), affiliated with M.J.P. Rohilkhand University (2008–2011), and an MCA at Sharda University, Greater Noida (2012–2015). I worked at CEBS Worldwide, Noida (2015–2019), and Perfaware India Pvt. Ltd. (2019–2026), with approximately 11 years of professional experience.
 
 Connect on [X (Twitter) — @NadeemAhmadTech](https://x.com/NadeemAhmadTech).

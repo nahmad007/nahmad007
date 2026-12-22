@@ -6,7 +6,7 @@
 
 IBM Sterling OMS · Java & Spring Boot · Apache Kafka · Omnichannel Commerce · Distributed Systems
 
-[LinkedIn](https://www.linkedin.com/in/nadeem-ahmad/) · [Professional website](https://nahmad007.github.io/) · [Engineering Portfolio](https://github.com/nahmad007/Ecommerce) · Greater Delhi Area, India
+[LinkedIn](https://www.linkedin.com/in/nadeem-ahmad/) · [IBM Sterling OMS and Java portfolio](https://nahmad007.github.io/) · [Engineering Portfolio](https://github.com/nahmad007/Ecommerce) · Greater Delhi Area, India
 
 </div>
 
@@ -14,9 +14,9 @@ IBM Sterling OMS · Java & Spring Boot · Apache Kafka · Omnichannel Commerce �
 
 ## Engineering focus
 
-I build enterprise commerce systems that connect digital storefronts, order management, inventory, stores and fulfillment networks. With approximately 11 years of hands-on experience, I combine order management domain expertise, Java engineering, distributed integration and technical solution design.
+I’m Nadeem Ahmad, a Lead Software Engineer with around 11 years in retail technology. I build Java microservices with Spring Boot and Apache Kafka and integrate IBM Sterling Order Management System (OMS) with storefronts, stores and fulfillment networks.
 
-My focus is designing and delivering reliable services from agreed business requirements: defining boundaries and contracts, prototyping technical options, implementing services, reviewing code, validating behavior and supporting releases.
+My work covers inventory availability, checkout reservations, order sourcing and payment integration. I turn agreed requirements into service contracts and prototypes, review code and help teams test and release changes.
 
 ## Professional experience
 
@@ -36,6 +36,8 @@ My focus is designing and delivering reliable services from agreed business requ
 | [03 · Inventory & fulfillment](https://github.com/nahmad007/Ecommerce/blob/master/architecture/03-inventory-fulfillment.md) | Stock promises, atomic holds, sourcing and pickup |
 | [04 · Payments & returns](https://github.com/nahmad007/Ecommerce/blob/master/architecture/04-payments-returns.md) | Authorization, partial capture, refunds and reconciliation |
 | [05 · Service reliability](https://github.com/nahmad007/Ecommerce/blob/master/architecture/05-reliability.md) | Observability, retry policies, fault isolation and recovery |
+
+[**Java inventory reservation walkthrough**](https://nahmad007.github.io/java-inventory-reservation.html) — What happens when 80 checkout requests compete for 25 units and a shopper retries after a timeout?
 
 **Executable learning lab:** [Java inventory reservation concurrency](https://github.com/nahmad007/Ecommerce/tree/master/labs/inventory-reservation) — illustrates atomic stock checks and idempotent requests in a single JVM. Local self-tests passed with 25 units and 80 competing requests; the lab is a starter reference, not a distributed production service.
 
